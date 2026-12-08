@@ -1,2 +1,2 @@
-$title = 'Laboratory menu'
+$title = 'Laboratory menu | Help'
 Write-Output $title
